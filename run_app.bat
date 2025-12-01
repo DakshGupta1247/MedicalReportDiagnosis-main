@@ -1,0 +1,6 @@
+@echo off
+echo Starting Backend...
+start cmd /k "uvicorn server.main:app --reload"
+echo Starting Frontend...
+start cmd /k "streamlit run client/app.py"
+echo Application started.
